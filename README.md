@@ -15,13 +15,31 @@ Pegue a versão mais recente em **[Releases](https://github.com/Ruina-Survivel/r
 
 | Sistema | Arquivo |
 |---|---|
-| macOS (Apple Silicon) | `RUINA-<versão>-arm64.dmg` |
-| Windows | em breve |
+| macOS 13 ou mais novo, com Apple Silicon | `RUINA-<versão>-arm64.dmg` |
+| Windows 10 ou mais novo, de 64 bits | `RUINA-Setup-<versão>.exe` |
 
-O RUÍNA se joga só instalado, pelo launcher.
+Os outros arquivos de cada versão são do launcher, que os usa para atualizar o jogo sozinho. O RUÍNA se joga só instalado.
+
+## Instalar
+
+O RUÍNA ainda não tem a assinatura paga da Apple nem da Microsoft, então o sistema avisa na primeira vez.
+
+**No Mac**
+
+1. Abra o `.dmg` e arraste o RUÍNA para a pasta Aplicativos.
+2. Abra o RUÍNA. O macOS bloqueia: feche o aviso sem mover o app para o Lixo.
+3. Em Ajustes do Sistema › Privacidade e Segurança, desça até Segurança e clique em **Abrir Mesmo Assim**.
+
+**No Windows**
+
+1. Abra o `.exe`.
+2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**.
+3. Siga o instalador até o fim.
+
+Depois disso, o launcher avisa quando sai uma versão nova e instala com um clique.
 
 > [!WARNING]
-> Baixe o RUÍNA só deste repositório ou do site oficial. Arquivos de outros lugares podem ter vírus.
+> Baixe o RUÍNA só deste repositório ou do site oficial, [ruinagame.vercel.app](https://ruinagame.vercel.app). Arquivos de outros lugares podem ter vírus.
 
 ## Licença
 
