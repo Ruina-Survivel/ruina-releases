@@ -3,7 +3,6 @@
 # RUÍNA — downloads
 
 <p align="center">
-  <a href="https://ruina-omega.vercel.app"><b>Jogar no navegador</b></a> ·
   <a href="https://github.com/Ruina-Survivel/ruina-releases/releases"><b>Baixar</b></a> ·
   <a href="https://github.com/Ruina-Survivel"><b>Ruina-Survivel</b></a>
 </p>
@@ -19,7 +18,7 @@ Pegue a versão mais recente em **[Releases](https://github.com/Ruina-Survivel/r
 | macOS (Apple Silicon) | `RUINA-<versão>-arm64.dmg` |
 | Windows | em breve |
 
-Prefere não instalar? [Jogue no navegador](https://ruina-omega.vercel.app).
+O RUÍNA se joga só instalado, pelo launcher.
 
 > [!WARNING]
 > Baixe o RUÍNA só deste repositório ou do site oficial. Arquivos de outros lugares podem ter vírus.
