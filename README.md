@@ -1,8 +1,9 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Ruina-Survivel/ruina-releases/main/.github/capa.jpg" alt="RUÍNA" width="100%"></p>
 
-# RUÍNA — downloads
+# RUÍNA: downloads
 
 <p align="center">
+  <a href="https://ruinagame.cc"><b>Site oficial</b></a> ·
   <a href="https://github.com/Ruina-Survivel/ruina-releases/releases"><b>Baixar</b></a> ·
   <a href="https://github.com/Ruina-Survivel"><b>Ruina-Survivel</b></a>
 </p>
@@ -36,10 +37,10 @@ O RUÍNA ainda não tem a assinatura paga da Apple nem da Microsoft, então o si
 2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**.
 3. Siga o instalador até o fim.
 
-Depois disso, o launcher avisa quando sai uma versão nova e instala com um clique.
+Depois disso, o launcher baixa e instala cada versão nova sozinho.
 
 > [!WARNING]
-> Baixe o RUÍNA só deste repositório ou do site oficial, [ruinagame.vercel.app](https://ruinagame.vercel.app). Arquivos de outros lugares podem ter vírus.
+> Baixe o RUÍNA só deste repositório ou do site oficial, [ruinagame.cc](https://ruinagame.cc). Arquivos de outros lugares podem ter vírus.
 
 ## Licença
 
